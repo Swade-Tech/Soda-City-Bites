@@ -92,7 +92,7 @@ main {
 }
 
 .intro {
-    color: #6D7378;
+    color: #505B64;
     font-size: clamp(16px, 2vw, 20px);
     line-height: 1.55;
     margin: 0 0 35px;
@@ -100,7 +100,7 @@ main {
 
 .hero-note {
     background: #C4A45F;
-    color: white;
+    color: #142A3A;
     padding: clamp(20px, 3vw, 28px);
     border-radius: 16px;
     margin-bottom: 38px;
@@ -147,7 +147,7 @@ main {
 }
 
 .card p {
-    color: #59636B;
+    color: #4B5660;
     line-height: 1.55;
     margin: 8px;
 }
@@ -155,7 +155,7 @@ main {
 .tag {
     display: inline-block;
     background: #EF7055;
-    color: white;
+    color: #142A3A;
     padding: 6px 12px;
     border-radius: 20px;
     font-size: 13px;
@@ -177,7 +177,8 @@ main {
 }
 
 .button:hover {
-    background: #EF7055;
+    background: #C84F3D;
+    color: #FFFFFF;
 }
 
 .info-box {
@@ -251,7 +252,68 @@ button {
 }
 
 button:hover {
-    background: #EF7055;
+    background: #C84F3D;
+    color: #FFFFFF;
+}
+
+/* Home page interactive food suggestion */
+.food-finder {
+    background: #C4A45F;
+    color: #142A3A;
+    border-radius: 16px;
+    padding: 22px;
+    margin: 0 0 35px;
+    line-height: 1.6;
+}
+
+.food-finder h2 {
+    margin: 0 0 8px;
+}
+
+.food-finder p {
+    margin: 8px 0;
+}
+
+.food-finder button {
+    background: #142A3A;
+    color: #FFFFFF;
+}
+
+.surprise-result {
+    min-height: 1.5em;
+    font-weight: 700;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.field-error {
+    min-height: 1.1em;
+    color: #A1261A;
+    font-weight: 700;
+}
+
+[aria-invalid="true"] {
+    border: 2px solid #A1261A;
+}
+
+.form-required-note,
+.form-note {
+    color: #505B64;
+    font-size: 0.92rem;
+}
+
+.form-feedback {
+    min-height: 1.5em;
+    font-weight: 700;
+    color: #14532D;
+}
+
+.form-feedback.error {
+    color: #A1261A;
 }
 
 footer {
@@ -365,8 +427,88 @@ footer {
         padding: 18px;
     }
 
-    footer {
+    /* Home page interactive food suggestion */
+.food-finder {
+    background: #C4A45F;
+    color: #142A3A;
+    border-radius: 16px;
+    padding: 22px;
+    margin: 0 0 35px;
+    line-height: 1.6;
+}
+
+.food-finder h2 {
+    margin: 0 0 8px;
+}
+
+.food-finder p {
+    margin: 8px 0;
+}
+
+.food-finder button {
+    background: #142A3A;
+    color: #FFFFFF;
+}
+
+.surprise-result {
+    min-height: 1.5em;
+    font-weight: 700;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.field-error {
+    min-height: 1.1em;
+    color: #A1261A;
+    font-weight: 700;
+}
+
+[aria-invalid="true"] {
+    border: 2px solid #A1261A;
+}
+
+.form-required-note,
+.form-note {
+    color: #505B64;
+    font-size: 0.92rem;
+}
+
+.form-feedback {
+    min-height: 1.5em;
+    font-weight: 700;
+    color: #14532D;
+}
+
+.form-feedback.error {
+    color: #A1261A;
+}
+
+footer {
         flex-direction: column;
         padding: 22px 16px;
+    }
+}
+
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid #A1261A;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    .food-finder {
+        padding: 18px;
+        margin-bottom: 28px;
+    }
+
+    .recommend-box h2 {
+        font-size: 24px;
     }
 }

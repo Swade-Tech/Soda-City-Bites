@@ -8,8 +8,11 @@
     -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Recommend a restaurant in or around Columbia, South Carolina and help other students discover local food with Soda City Bites.">
+    <meta name="theme-color" content="#142A3A">
     <title>Soda City Bites | Recommend a Restaurant</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 <header>
@@ -30,25 +33,57 @@
 
     <section class="recommend-box">
         <h2>Restaurant Recommendation</h2>
-        <form action="#" method="post">
-            <label for="restaurant">Restaurant Name</label>
-            <input type="text" id="restaurant" name="restaurant" placeholder="Enter restaurant name">
+        <form id="recommendation-form" action="#" method="post" novalidate>
+            <div class="form-field">
+                <label for="visitor-name">Your Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="visitor-name" name="visitor_name" autocomplete="name"
+                       placeholder="Enter your name" required aria-describedby="visitor-name-error">
+                <small class="field-error" id="visitor-name-error"></small>
+            </div>
 
-            <label for="cuisine">Type of Food</label>
-            <select id="cuisine" name="cuisine">
-                <option value="">Select a category</option>
-                <option value="southern">Southern Food</option>
-                <option value="international">International Food</option>
-                <option value="desserts">Desserts &amp; Drinks</option>
-                <option value="other">Other</option>
-            </select>
+            <div class="form-field">
+                <label for="visitor-email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="visitor-email" name="visitor_email" autocomplete="email"
+                       placeholder="you@example.com" required aria-describedby="visitor-email-error">
+                <small class="field-error" id="visitor-email-error"></small>
+            </div>
 
-            <label for="location">Location</label>
-            <input type="text" id="location" name="location" placeholder="Columbia, SC">
+            <div class="form-field">
+                <label for="restaurant">Restaurant Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="restaurant" name="restaurant" placeholder="Enter restaurant name"
+                       required aria-describedby="restaurant-error">
+                <small class="field-error" id="restaurant-error"></small>
+            </div>
 
-            <label for="recommendation">Why do you recommend it?</label>
-            <textarea id="recommendation" name="recommendation" rows="6" placeholder="Tell us about the restaurant, favorite dishes, prices, or anything else students should know."></textarea>
+            <div class="form-field">
+                <label for="cuisine">Type of Food <span aria-hidden="true">*</span></label>
+                <select id="cuisine" name="cuisine" required aria-describedby="cuisine-error">
+                    <option value="">Select a category</option>
+                    <option value="southern">Southern Food</option>
+                    <option value="international">International Food</option>
+                    <option value="desserts">Desserts &amp; Drinks</option>
+                    <option value="other">Other</option>
+                </select>
+                <small class="field-error" id="cuisine-error"></small>
+            </div>
 
+            <div class="form-field">
+                <label for="location">Location <span aria-hidden="true">*</span></label>
+                <input type="text" id="location" name="location" placeholder="Columbia, SC"
+                       required aria-describedby="location-error">
+                <small class="field-error" id="location-error"></small>
+            </div>
+
+            <div class="form-field">
+                <label for="recommendation">Why do you recommend it? <span aria-hidden="true">*</span></label>
+                <textarea id="recommendation" name="recommendation" rows="6" minlength="15" required
+                          placeholder="Tell us about the restaurant, favorite dishes, prices, or anything else students should know."
+                          aria-describedby="recommendation-error"></textarea>
+                <small class="field-error" id="recommendation-error"></small>
+            </div>
+
+            <p class="form-required-note">* Required fields</p>
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
             <button type="submit">Submit Recommendation</button>
         </form>
     </section>
@@ -56,6 +91,7 @@
     <section class="info-box">
         <h2>What makes a helpful recommendation?</h2>
         <p>Include the restaurant name, type of cuisine, location, price range, favorite dishes, and anything that would help another student decide where to eat.</p>
+        <p class="form-note">This is a front-end demonstration form. It validates your entries in the browser but does not store or send recommendations.</p>
     </section>
 </main>
 

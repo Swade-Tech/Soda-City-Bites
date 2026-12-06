@@ -8,12 +8,14 @@
     -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Southern food, international cuisine, desserts, drinks, and restaurant ideas in Columbia, South Carolina with Soda City Bites.">
+    <meta name="theme-color" content="#142A3A">
     <title>Soda City Bites | Home</title>
     <link rel="stylesheet" href="styles.css">
     <style>
         .hero-note {
             background: #C4A45F;
-            color: white;
+            color: #142A3A;
             padding: 28px;
             border-radius: 16px;
             margin-bottom: 38px;
@@ -23,6 +25,7 @@
             line-height: 1.6;
         }
     </style>
+    <script src="script.js" defer></script>
 </head>
 <body>
 <header>
@@ -43,6 +46,13 @@
     <section class="hero-note">
         <h2>Explore Columbia's Food Scene</h2>
         <p>Discover food and restaurants in and around Columbia, South Carolina. Soda City Bites is designed to help USC students find Southern food, international food, desserts, drinks, and restaurant options.</p>
+    </section>
+
+    <section class="food-finder" aria-labelledby="food-finder-title">
+        <h2 id="food-finder-title">Not sure what to eat?</h2>
+        <p>Get a quick food idea from the Soda City Bites guide.</p>
+        <button type="button" id="surprise-button">Surprise me</button>
+        <p id="surprise-result" class="surprise-result" aria-live="polite">Your next meal idea will appear here.</p>
     </section>
 
     <section class="cards">
